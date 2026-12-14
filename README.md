@@ -5,7 +5,9 @@
 2026 B.E. Computer Science and Engineering graduate based in Bengaluru, India. I build machine learning, Generative AI and Django applications, and I am looking for entry-level roles in AI Engineering, Machine Learning, Generative AI and Python development.
 
 🌐 **Portfolio:** https://virataiah-portfolio.vercel.app
+
 💼 **LinkedIn:** https://www.linkedin.com/in/m-h-virataiah059/
+
 📧 **Email:** mhvirat1718@gmail.com
 
 ## Featured project
